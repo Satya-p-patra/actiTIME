@@ -20,6 +20,7 @@ public class TC01_CreateEditDelete_Work extends BaseTest {
 	public void createWork() throws InterruptedException, IOException {
 		Home home = new Home(driver);
 		home.clickonListmanagement();
+		System.out.println("On List Management Page!")
 		
 		ListManagement lm = new ListManagement(driver);
 		lm.createWork();
